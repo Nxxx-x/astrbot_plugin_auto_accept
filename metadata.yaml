@@ -1,0 +1,9 @@
+name: astrbot_plugin_auto_accept
+display_name: 自动同意好友与群邀请
+author: 小雨季
+version: 1.0.0
+desc: 载入即生效，自动同意 OneBot 好友请求，并自动同意他人邀请机器人进群的请求。
+repo: https://github.com/Nxxx-x/astrbot_plugin_auto_accept
+astrbot_version: ">=4.0,<5"
+support_platforms:
+  - aiocqhttp
